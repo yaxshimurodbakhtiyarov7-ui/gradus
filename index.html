@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Temperatura Konvertori</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Celsius → Kelvin & Fahrenheit</h1>
+
+    <label>Celsius (°C):</label>
+    <input id="cInput" type="number" placeholder="Masalan: 25">
+
+    <button id="convertBtn">Konvert</button>
+
+    <p id="error" class="error"></p>
+
+    <div id="results" class="result">
+      <p id="kVal">Kelvin: —</p>
+      <p id="fVal">Fahrenheit: —</p>
+    </div>
+
+    <button id="resetBtn" class="ghost">Tozalash</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
